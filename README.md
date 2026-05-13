@@ -1,8 +1,10 @@
 # DevOps Portfolio — Path
-Repo de práctica del plan DevOps.
-## Ramas
-- `main` — código estable, solo merge via PR
-- `develop` — integración continua
-- `feature/*` — funcionalidades nuevas
-- `hotfix/*` — correcciones urgentes en producción
-# Develop branch activa
+Demostración del flujo Gitflow aplicado a scripts de administración Linux. [cite: 152, 153]
+## Flujo de trabajo [cite: 154]
+| Rama | Propósito | Se crea desde | Merge hacia | [cite: 155]
+|---|---|---|---| [cite: 156]
+| `main` | Código en producción | — | — | [cite: 157]
+| `develop` | Integración continua | `main` | `main` (via release) | [cite: 158]
+| `feature/*` | Nuevas funcionalidades | `develop` | `develop` (via PR) | [cite: 159]
+| `release/*` | Preparación de versión | `develop` | `main` + `develop` | [cite: 160]
+| `hotfix/*` | Correcciones urgentes | `main` | `main` + `develop` | [cite: 161]
